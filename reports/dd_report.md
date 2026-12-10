@@ -1,6 +1,6 @@
 # Third-party due diligence report
 
-Screened on 2026-12-09 against 31,107 listed names from the US, UK, Australian and UN sanctions lists. All third parties are synthetic.
+Screened on 2026-12-10 against 31,140 listed names from the US, UK, Australian and UN sanctions lists. All third parties are synthetic.
 
 | ID | Third party | Country | Tier | Points | Status |
 |---|---|---|---|---|---|
